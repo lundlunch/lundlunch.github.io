@@ -45,7 +45,7 @@
       "status": "live",
       "error": null,
       "fetched": "2026-11-23T09:04:38.828Z",
-      "fetchMs": 823
+      "fetchMs": 0
     },
     {
       "name": "Cafe Bryggan",
@@ -84,7 +84,7 @@
       "status": "live",
       "error": null,
       "fetched": "2026-11-23T09:04:41.605Z",
-      "fetchMs": 3556
+      "fetchMs": 0
     },
     {
       "name": "Eatery Lund",
@@ -160,7 +160,7 @@
       "status": "live",
       "error": null,
       "fetched": "2026-11-23T09:04:40.313Z",
-      "fetchMs": 2264
+      "fetchMs": 0
     },
     {
       "name": "Höjdpunkten / Smaka på Kina",
@@ -205,7 +205,7 @@
       "status": "live",
       "error": null,
       "fetched": "2026-11-23T09:04:38.579Z",
-      "fetchMs": 527
+      "fetchMs": 0
     },
     {
       "name": "Ideon Edison",
@@ -249,7 +249,7 @@
       "status": "live",
       "error": null,
       "fetched": "2026-11-23T09:04:39.327Z",
-      "fetchMs": 1274
+      "fetchMs": 0
     },
     {
       "name": "Kantin",
@@ -257,42 +257,42 @@
       "menu_url": "https://www.kantinlund.se/",
       "days": [
         [
-          "Chipotlerostad kyckling – örtaioli – syrad kål – friterad tortilla – rostad majs – potatis",
-          "Veckans vegetariska: Rostad bakad spetskål – pumpapuré – frön – röd jalapeño – fetaost – brysselkål – potatis",
+          "Rostat kyckling – sweetchilimajo – gurka – röd chili – groddar – kycklingsky – sesam – koriander – ris",
+          "Veckans vegetariska: Potatis & purjolökssoppa – pickles – rostade frön – smetana – ört",
           "Månadens alternativ: Gulasch – nattbakat högrev – paprika – lök – smetana – potatis – persilja"
         ],
         [
-          "Sotad laxfilé – chilibeurre blanc – cashewnötter – lime – böngroddar – gurka – fänkål – potatis – sesam",
-          "Veckans vegetariska: Rostad bakad spetskål – pumpapuré – frön – röd jalapeño – fetaost – brysselkål – potatis",
+          "Ramen – räkor – nudlar – ägg – chili – pakchoi – morot – koriander",
+          "Veckans vegetariska: Potatis & purjolökssoppa – pickles – rostade frön – smetana – ört",
           "Månadens alternativ: Gulasch – nattbakat högrev – paprika – lök – smetana – potatis – persilja"
         ],
         [
-          "Nattbakad gris – morot- & misopuré – friterad grönkål – röd chili – rostad morot – potatis",
-          "Veckans vegetariska: Rostad bakad spetskål – pumpapuré – frön – röd jalapeño – fetaost – brysselkål – potatis",
+          "Nattbakad fläsksida – potatismos – cidersås – rostad kål – pickles – örter",
+          "Veckans vegetariska: Potatis & purjolökssoppa – pickles – rostade frön – smetana – ört",
           "Månadens alternativ: Gulasch – nattbakat högrev – paprika – lök – smetana – potatis – persilja"
         ],
         [
-          "Oxtartar – jalapeñomajo – bakad paprika – picklad jalapeño & lök – friterad tortilla – koriander",
-          "Veckans vegetariska: Rostad bakad spetskål – pumpapuré – frön – röd jalapeño – fetaost – brysselkål – potatis",
+          "Oxtartar – sojamajo – sesamknäcke – syrad kålrabbi – jordärtskocka – saltrostade jordnötter – färsk jalapeño – mâche",
+          "Veckans vegetariska: Potatis & purjolökssoppa – pickles – rostade frön – smetana – ört",
           "Månadens alternativ: Gulasch – nattbakat högrev – paprika – lök – smetana – potatis – persilja"
         ],
         [
-          "Skirtsteak – klyftpotatis – chilimajo – rostade haricot verts – skysås – pickles – örter",
-          "Veckans vegetariska: Rostad bakad spetskål – pumpapuré – frön – röd jalapeño – fetaost – brysselkål – potatis",
+          "Helstekt fläskfile – choronmajo – rostad potatis – bakad tomat – skysås – pickles – örter",
+          "Veckans vegetariska: Potatis & purjolökssoppa – pickles – rostade frön – smetana – ört",
           "Månadens alternativ: Gulasch – nattbakat högrev – paprika – lök – smetana – potatis – persilja"
         ]
       ],
-      "week": 47,
+      "week": 48,
       "year": null,
-      "date_label": "Meny 16/11 – 20/11",
+      "date_label": "Meny 23/11 – 27/11",
       "permanent": false,
       "originalLanguage": "sv",
       "coffeeIncluded": true,
       "source": "Restaurant website",
       "status": "live",
       "error": null,
-      "fetched": "2026-11-23T09:04:39.147Z",
-      "fetchMs": 1093
+      "fetched": "2026-11-23T09:45:45.962Z",
+      "fetchMs": 948
     },
     {
       "name": "Medicon Village / Inspira",
@@ -340,7 +340,7 @@
       "status": "live",
       "error": null,
       "fetched": "2026-11-23T09:04:39.324Z",
-      "fetchMs": 1269
+      "fetchMs": 0
     },
     {
       "name": "Salads and Smoothies",
@@ -464,7 +464,7 @@
       "status": "live",
       "error": null,
       "fetched": "2026-11-23T09:04:41.551Z",
-      "fetchMs": 3495
+      "fetchMs": 0
     },
     {
       "name": "Lokal 4",
@@ -525,7 +525,7 @@
       "status": "cached",
       "error": "Lokal 4 bilingual menu has an unexpected number of lines.",
       "fetched": "2026-11-16T08:55:20.291Z",
-      "fetchMs": 1634
+      "fetchMs": 1133
     },
     {
       "name": "Matstudio Kungsmarken",
@@ -564,7 +564,7 @@
       "status": "live",
       "error": null,
       "fetched": "2026-11-23T09:04:40.176Z",
-      "fetchMs": 2117
+      "fetchMs": 0
     },
     {
       "name": "Troppo",
@@ -608,7 +608,7 @@
       "status": "cached",
       "error": "Troppo dish titles not found.",
       "fetched": "2026-11-10T10:19:31.689Z",
-      "fetchMs": 1173
+      "fetchMs": 320
     }
   ],
   "errors": [
@@ -621,5 +621,5 @@
       "detail": "Lokal 4 bilingual menu has an unexpected number of lines."
     }
   ],
-  "updated": "2026-11-23T09:04:41.605Z"
+  "updated": "2026-11-23T09:45:46.275Z"
 }
