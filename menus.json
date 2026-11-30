@@ -45,7 +45,7 @@
       "status": "live",
       "error": null,
       "fetched": "2026-11-30T09:09:43.455Z",
-      "fetchMs": 782
+      "fetchMs": 0
     },
     {
       "name": "Cafe Bryggan",
@@ -84,7 +84,7 @@
       "status": "live",
       "error": null,
       "fetched": "2026-11-30T09:09:44.644Z",
-      "fetchMs": 1841
+      "fetchMs": 0
     },
     {
       "name": "Eatery Lund",
@@ -158,7 +158,7 @@
       "status": "live",
       "error": null,
       "fetched": "2026-11-30T09:09:44.875Z",
-      "fetchMs": 2071
+      "fetchMs": 0
     },
     {
       "name": "Höjdpunkten / Smaka på Kina",
@@ -203,7 +203,7 @@
       "status": "live",
       "error": null,
       "fetched": "2026-11-30T09:09:43.362Z",
-      "fetchMs": 554
+      "fetchMs": 0
     },
     {
       "name": "Ideon Edison",
@@ -247,7 +247,7 @@
       "status": "live",
       "error": null,
       "fetched": "2026-11-30T09:09:43.755Z",
-      "fetchMs": 947
+      "fetchMs": 0
     },
     {
       "name": "Kantin",
@@ -290,7 +290,7 @@
       "status": "live",
       "error": null,
       "fetched": "2026-11-30T09:09:43.789Z",
-      "fetchMs": 979
+      "fetchMs": 0
     },
     {
       "name": "Medicon Village / Inspira",
@@ -338,7 +338,7 @@
       "status": "live",
       "error": null,
       "fetched": "2026-11-30T09:09:44.131Z",
-      "fetchMs": 1321
+      "fetchMs": 0
     },
     {
       "name": "Salads and Smoothies",
@@ -462,7 +462,7 @@
       "status": "live",
       "error": null,
       "fetched": "2026-11-30T09:09:48.708Z",
-      "fetchMs": 5898
+      "fetchMs": 0
     },
     {
       "name": "Lokal 4",
@@ -470,60 +470,60 @@
       "menu_url": "https://lokal4.se/lunchmeny/",
       "days": [
         [
-          "Fläskestek – rödkål – äpple",
-          "Veg: Morotsbiffar – rödbetstzatziki – persilja"
+          "Sej – musselvelouté – broccoli",
+          "Veg: Burgare – coleslaw – dressing"
         ],
         [
-          "Viltskavsgryta – champinjon – vinbär",
-          "Veg: Arancini – rotfrukter – timjansky"
+          "Fläskbog – bönor – bearnaisesås",
+          "Veg: Palsternacksbiff – aioli– ost"
         ],
         [
-          "Örtagårdsstek – gelé – savoykål",
-          "Veg: Halloumipytt – ägg – senapscreme"
+          "Kålpudding – lingon – gräddsås",
+          "Veg: Risotto – basilika – tempura grönsaker"
         ],
         [
-          "Kycklingwok – vattenkastanj – teriyaki",
-          "Veg: Majsfritters – jordärtskocka – jalapenodip"
+          "Kyckling – ratatouille – rosmarin",
+          "Veg: Broccolipaj– fetaost – tomatcreme"
         ],
         [
-          "Kolja – gubbröra – brynt smör",
-          "Veg: Svampcrepes – spenat – kikärtor"
+          "Pulled meat – creamy corn – smetana",
+          "Veg: Melanzane – mozzarella – aubergine"
         ]
       ],
-      "week": 47,
+      "week": 49,
       "year": null,
       "date_label": null,
       "permanent": false,
       "originalLanguage": "sv",
       "days_en": [
         [
-          "Pork roast – red cabbage – apple",
-          "Veg: Carrot patties- beetroot tzatziki – parsley"
+          "Pollock – mussel velouté – broccoli",
+          "Veg: Burger- coleslaw – classic dressing"
         ],
         [
-          "Game stew – mushroom – currants",
-          "Veg: Arancini – rootcrops – thyme gravy"
+          "Pork shoulder – beans -bearnaise sauce",
+          "Veg: Parsnip patties – aioli – cheese"
         ],
         [
-          "Herbroast – jelly – savoykål",
-          "Veg: Halloumi hash – egg – mustard creme"
+          "Cabbage meat loaf– lingonberries – cream sauce",
+          "Veg: Risotto – basil – tempura vegetables"
         ],
         [
-          "Chicken wok – water chestnut – teriyaki",
-          "Veg: Cornfritters – Jerusalem artichoke – jalapenodip"
+          "Chicken – ratatouille – rosemary",
+          "Veg: Broccoli pie – feta cheese – tomato creme"
         ],
         [
-          "Haddock – “egg and herring salad”- brown butter",
-          "Veg: Mushroom crepes – spinach – chick peas"
+          "Pulled meat – creamy corn – smetana",
+          "Veg: Melanzane – mozzarella – aubergine"
         ]
       ],
       "coffeeIncluded": true,
       "price": "Dagens lunch 150kr",
       "source": "Restaurant website",
-      "status": "cached",
-      "error": "Lokal 4 bilingual menu has an unexpected number of lines.",
-      "fetched": "2026-11-16T08:55:20.291Z",
-      "fetchMs": 1634
+      "status": "live",
+      "error": null,
+      "fetched": "2026-11-30T09:16:26.424Z",
+      "fetchMs": 1160
     },
     {
       "name": "Matstudio Kungsmarken",
@@ -562,7 +562,7 @@
       "status": "live",
       "error": null,
       "fetched": "2026-11-30T09:09:44.499Z",
-      "fetchMs": 1686
+      "fetchMs": 0
     },
     {
       "name": "Troppo",
@@ -604,20 +604,16 @@
       "price": "Lunch 159-169kr",
       "source": "Restaurant website",
       "status": "cached",
-      "error": "Troppo dish titles not found.",
+      "error": "Troppo menu validation failed.",
       "fetched": "2026-11-10T10:19:31.689Z",
-      "fetchMs": 1249
+      "fetchMs": 313
     }
   ],
   "errors": [
     {
       "name": "Troppo",
-      "detail": "Troppo dish titles not found."
-    },
-    {
-      "name": "Lokal 4",
-      "detail": "Lokal 4 bilingual menu has an unexpected number of lines."
+      "detail": "Troppo menu validation failed."
     }
   ],
-  "updated": "2026-11-30T09:09:48.708Z"
+  "updated": "2026-11-30T09:16:26.424Z"
 }
