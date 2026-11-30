@@ -523,7 +523,7 @@
       "status": "live",
       "error": null,
       "fetched": "2026-11-30T09:16:26.424Z",
-      "fetchMs": 1160
+      "fetchMs": 0
     },
     {
       "name": "Matstudio Kungsmarken",
@@ -570,50 +570,45 @@
       "menu_url": "https://www.troppo.se/lunch",
       "days": [
         [
-          "Kuay Tiaw Kai Yang - Egg noodle soup, grilled chicken, boiled egg, bean sprouts, pak choi, cilantro, black radish. (Chinese/Thai)",
-          "Spicy Pad Kaprao - Minced beef, chili, garlic, holy basil, house oyster sauce, jasmine rice & an egg - sunny side up! (Thai)",
-          "Dragon Cake - Stir-fried winter radish, bean sprouts, garlic, chives, cilantro, homemade sriracha sauce, soy protein. Choice to add an egg. (S-E Asia/Troppo)"
+          "Tom Yum Kai Coconut cream, chicken, kaffir, galangal, lemongrass, chili, onion, tomatoes, mushrooms, cilantro Complimentary jasmine rice. (Thai)",
+          "Pad Prik Nuea Stir-fried beef, oyster sauce, garlic, broccoli, cauliflower, tomatoes, onion, spring onion, mushrooms, Complimentary jasmine rice. (Thai-Troppo)",
+          "Pad Prik Jea Stir-fried vegan \"chicken\" (soy), vegan oyster sauce, garlic, broccoli, cauliflower, tomatoes, onion, spring onion, mushrooms, Complimentary jasmine rice. (Thai-Troppo)"
         ],
         [
-          "Kuay Tiaw Kai Yang - Egg noodle soup, grilled chicken, boiled egg, bean sprouts, pak choi, cilantro, black radish. (Chinese/Thai)",
-          "Spicy Pad Kaprao - Minced beef, chili, garlic, holy basil, house oyster sauce, jasmine rice & an egg - sunny side up! (Thai)",
-          "Dragon Cake - Stir-fried winter radish, bean sprouts, garlic, chives, cilantro, homemade sriracha sauce, soy protein. Choice to add an egg. (S-E Asia/Troppo)"
+          "Tom Yum Kai Coconut cream, chicken, kaffir, galangal, lemongrass, chili, onion, tomatoes, mushrooms, cilantro Complimentary jasmine rice. (Thai)",
+          "Pad Prik Nuea Stir-fried beef, oyster sauce, garlic, broccoli, cauliflower, tomatoes, onion, spring onion, mushrooms, Complimentary jasmine rice. (Thai-Troppo)",
+          "Pad Prik Jea Stir-fried vegan \"chicken\" (soy), vegan oyster sauce, garlic, broccoli, cauliflower, tomatoes, onion, spring onion, mushrooms, Complimentary jasmine rice. (Thai-Troppo)"
         ],
         [
-          "Kuay Tiaw Kai Yang - Egg noodle soup, grilled chicken, boiled egg, bean sprouts, pak choi, cilantro, black radish. (Chinese/Thai)",
-          "Spicy Pad Kaprao - Minced beef, chili, garlic, holy basil, house oyster sauce, jasmine rice & an egg - sunny side up! (Thai)",
-          "Dragon Cake - Stir-fried winter radish, bean sprouts, garlic, chives, cilantro, homemade sriracha sauce, soy protein. Choice to add an egg. (S-E Asia/Troppo)"
+          "Tom Yum Kai Coconut cream, chicken, kaffir, galangal, lemongrass, chili, onion, tomatoes, mushrooms, cilantro Complimentary jasmine rice. (Thai)",
+          "Pad Prik Nuea Stir-fried beef, oyster sauce, garlic, broccoli, cauliflower, tomatoes, onion, spring onion, mushrooms, Complimentary jasmine rice. (Thai-Troppo)",
+          "Pad Prik Jea Stir-fried vegan \"chicken\" (soy), vegan oyster sauce, garlic, broccoli, cauliflower, tomatoes, onion, spring onion, mushrooms, Complimentary jasmine rice. (Thai-Troppo)"
         ],
         [
-          "Kuay Tiaw Kai Yang - Egg noodle soup, grilled chicken, boiled egg, bean sprouts, pak choi, cilantro, black radish. (Chinese/Thai)",
-          "Spicy Pad Kaprao - Minced beef, chili, garlic, holy basil, house oyster sauce, jasmine rice & an egg - sunny side up! (Thai)",
-          "Dragon Cake - Stir-fried winter radish, bean sprouts, garlic, chives, cilantro, homemade sriracha sauce, soy protein. Choice to add an egg. (S-E Asia/Troppo)"
+          "Tom Yum Kai Coconut cream, chicken, kaffir, galangal, lemongrass, chili, onion, tomatoes, mushrooms, cilantro Complimentary jasmine rice. (Thai)",
+          "Pad Prik Nuea Stir-fried beef, oyster sauce, garlic, broccoli, cauliflower, tomatoes, onion, spring onion, mushrooms, Complimentary jasmine rice. (Thai-Troppo)",
+          "Pad Prik Jea Stir-fried vegan \"chicken\" (soy), vegan oyster sauce, garlic, broccoli, cauliflower, tomatoes, onion, spring onion, mushrooms, Complimentary jasmine rice. (Thai-Troppo)"
         ],
         [
-          "Kuay Tiaw Kai Yang - Egg noodle soup, grilled chicken, boiled egg, bean sprouts, pak choi, cilantro, black radish. (Chinese/Thai)",
-          "Spicy Pad Kaprao - Minced beef, chili, garlic, holy basil, house oyster sauce, jasmine rice & an egg - sunny side up! (Thai)",
-          "Dragon Cake - Stir-fried winter radish, bean sprouts, garlic, chives, cilantro, homemade sriracha sauce, soy protein. Choice to add an egg. (S-E Asia/Troppo)"
+          "Tom Yum Kai Coconut cream, chicken, kaffir, galangal, lemongrass, chili, onion, tomatoes, mushrooms, cilantro Complimentary jasmine rice. (Thai)",
+          "Pad Prik Nuea Stir-fried beef, oyster sauce, garlic, broccoli, cauliflower, tomatoes, onion, spring onion, mushrooms, Complimentary jasmine rice. (Thai-Troppo)",
+          "Pad Prik Jea Stir-fried vegan \"chicken\" (soy), vegan oyster sauce, garlic, broccoli, cauliflower, tomatoes, onion, spring onion, mushrooms, Complimentary jasmine rice. (Thai-Troppo)"
         ]
       ],
-      "week": 45,
-      "year": null,
+      "week": 48,
+      "year": 2026,
       "date_label": null,
       "permanent": false,
       "originalLanguage": "en",
       "coffeeIncluded": true,
       "price": "Lunch 159-169kr",
       "source": "Restaurant website",
-      "status": "cached",
-      "error": "Troppo menu validation failed.",
-      "fetched": "2026-11-10T10:19:31.689Z",
-      "fetchMs": 313
+      "status": "live",
+      "error": null,
+      "fetched": "2026-11-30T09:21:40.706Z",
+      "fetchMs": 156
     }
   ],
-  "errors": [
-    {
-      "name": "Troppo",
-      "detail": "Troppo menu validation failed."
-    }
-  ],
-  "updated": "2026-11-30T09:16:26.424Z"
+  "errors": [],
+  "updated": "2026-11-30T09:21:40.706Z"
 }
