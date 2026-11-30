@@ -38,19 +38,17 @@ export function lokalEnglish(raw,days){
 export function parseMenu(c,raw){const kind=c.parser,ls=lines(raw),meta=metadata(ls);let ds=DAYS.map(()=>[]),lokalPairsEn;const permanent=kind==='salads';
  if(kind==='troppo'){
   // Locate dish titles rather than depending on weekday wording (Monday-Friday/Saturday).
-  const title=s=>/^([\p{L}\p{N}][^.!?]{1,100}?)\s+[-–—]\s*(.*)$/u.exec(s);
   const menuHeading=ls.findIndex(s=>/\blunch\s+menu\b/i.test(s));
   const searchFrom=menuHeading>=0?menuHeading+1:0;
-  const boilerplate=s=>/^(?:enjoy your lunch|great news|starting october|lunch is served|price includes|vegan\?|lunch is available|please note|saturday|monday|new weekly menu)/i.test(s);
   const dishes=[];let chunk=[];
   const flush=()=>{if(chunk.length&&chunk.join(' ').length>=25)dishes.push(chunk.join(' '));chunk=[];};
   for(const s of ls.slice(searchFrom)){
     if(/^(?:find us|contact|open(?:ing)? hours|öppettider|follow us|book a table|reservations?)\b/i.test(s))break;
     if(/^or[.!]?$/i.test(s)){flush();continue;}
-    if(boilerplate(s))continue;
-    const m=title(s);
-    if(m){flush();chunk=[m[1]+' -'+(m[2]?' '+m[2]:'')];}
-    else if(chunk.length)chunk.push(s);
+    if(/^(?:week\s+\d|lunch\s+\d|enjoy your lunch|great news|starting october|lunch is served|price includes|vegan\?|lunch is available|please note|(?:saturday|monday)\b)/i.test(s))continue;
+    if(price(s))continue;
+    chunk.push(s);
+    if(/\([A-Za-z /-]{2,40}\)\s*$/.test(s))flush();
   }
   flush();
   if(dishes.length<2||dishes.some(s=>s.length<25))throw Error('Troppo menu validation failed.');
