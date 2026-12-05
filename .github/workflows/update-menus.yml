@@ -1,5 +1,8 @@
 name: Update menus
 on:
+  push:
+    branches: [main]
+    paths: ['.automation/monday-menu-trigger.txt']
   workflow_dispatch:
     inputs:
       external_schedule:
@@ -22,8 +25,17 @@ concurrency:
   cancel-in-progress: false
 jobs:
   update:
+    outputs:
+      scraped: ${{ steps.window.outputs.run }}
     runs-on: ubuntu-latest
     steps:
+      - name: Read Monday trigger
+        if: github.event_name == 'push'
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: .automation/monday-menu-trigger.txt
+          sparse-checkout-cone-mode: false
       - name: Check Swedish-time refresh window
         id: window
         env:
@@ -33,7 +45,17 @@ jobs:
           day=$(TZ=Europe/Stockholm date +%u)
           hour=$(TZ=Europe/Stockholm date +%H)
           echo "Event: $EVENT_NAME; UTC: $(date -u '+%Y-%m-%d %H:%M:%S'); Stockholm: $(TZ=Europe/Stockholm date '+%Y-%m-%d %H:%M:%S %Z'); weekday=$day hour=$hour"
-          if [ "$EVENT_NAME" = "workflow_dispatch" ] && [ "$EXTERNAL_SCHEDULE" != "true" ]; then
+          if [ "$EVENT_NAME" = "push" ]; then
+            today=$(TZ=Europe/Stockholm date +%F)
+            requested=$(cat .automation/monday-menu-trigger.txt 2>/dev/null || true)
+            if [ "$day" = "1" ] && [ "$hour" -ge 6 ] && [ "$hour" -lt 12 ] && [ "$requested" = "$today" ]; then
+              echo 'run=true' >> "$GITHUB_OUTPUT"
+              echo 'troppo_only=false' >> "$GITHUB_OUTPUT"
+            else
+              echo 'run=false' >> "$GITHUB_OUTPUT"
+              echo 'Monday trigger skipped: not a dated request for this morning.' >> "$GITHUB_STEP_SUMMARY"
+            fi
+          elif [ "$EVENT_NAME" = "workflow_dispatch" ] && [ "$EXTERNAL_SCHEDULE" != "true" ]; then
             echo 'run=true' >> "$GITHUB_OUTPUT"
             echo 'troppo_only=false' >> "$GITHUB_OUTPUT"
           elif [ "$day" = "1" ] && [ "$hour" -ge 6 ] && [ "$hour" -lt 12 ]; then
@@ -48,6 +70,10 @@ jobs:
           echo "Decision: $(cat "$GITHUB_OUTPUT" | tr '\n' ' ')"
       - uses: actions/checkout@v4
         if: steps.window.outputs.run == 'true'
+        with:
+          ref: main
+          clean: true
+          sparse-checkout: ''
       - if: steps.window.outputs.run == 'true'
         uses: actions/setup-node@v4
         with:
@@ -83,7 +109,7 @@ jobs:
 
   publish:
     needs: update
-    if: needs.update.result == 'success'
+    if: needs.update.result == 'success' && needs.update.outputs.scraped == 'true'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
