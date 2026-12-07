@@ -45,7 +45,7 @@
       "status": "live",
       "error": null,
       "fetched": "2026-12-07T08:00:39.722Z",
-      "fetchMs": 676
+      "fetchMs": 0
     },
     {
       "name": "Cafe Bryggan",
@@ -84,7 +84,7 @@
       "status": "live",
       "error": null,
       "fetched": "2026-12-07T08:00:41.384Z",
-      "fetchMs": 2248
+      "fetchMs": 0
     },
     {
       "name": "Eatery Lund",
@@ -158,7 +158,7 @@
       "status": "live",
       "error": null,
       "fetched": "2026-12-07T08:00:40.970Z",
-      "fetchMs": 1833
+      "fetchMs": 0
     },
     {
       "name": "Höjdpunkten / Smaka på Kina",
@@ -203,7 +203,7 @@
       "status": "live",
       "error": null,
       "fetched": "2026-12-07T08:00:39.459Z",
-      "fetchMs": 320
+      "fetchMs": 0
     },
     {
       "name": "Ideon Edison",
@@ -247,7 +247,7 @@
       "status": "live",
       "error": null,
       "fetched": "2026-12-07T08:00:39.985Z",
-      "fetchMs": 845
+      "fetchMs": 0
     },
     {
       "name": "Kantin",
@@ -290,7 +290,7 @@
       "status": "live",
       "error": null,
       "fetched": "2026-12-07T08:00:40.026Z",
-      "fetchMs": 885
+      "fetchMs": 0
     },
     {
       "name": "Medicon Village / Inspira",
@@ -338,7 +338,7 @@
       "status": "live",
       "error": null,
       "fetched": "2026-12-07T08:00:40.070Z",
-      "fetchMs": 929
+      "fetchMs": 0
     },
     {
       "name": "Salads and Smoothies",
@@ -523,7 +523,7 @@
       "status": "live",
       "error": null,
       "fetched": "2026-12-07T08:00:40.383Z",
-      "fetchMs": 1240
+      "fetchMs": 0
     },
     {
       "name": "Matstudio Kungsmarken",
@@ -531,27 +531,27 @@
       "menu_url": "https://www.matstudiokungsmarken.se/lunch/",
       "days": [
         [
-          "Pannbiff med stekt lök, pressgurka, rårörda lingon, gräddsås och potatispuré",
-          "Veckans gröda: Polenta med peccorino, rostad vitlökscreme, smörkokt ärta och confiterad tomat"
+          "Kotlettrad med dragon, puré på jordärtskocka samt gräddsås och bakad jordärtskocka",
+          "Veckans gröda: Variation på jordärtskocka med dragon, svampskum, linser och shiitake"
         ],
         [
-          "Laxöring med vitvinsås, lagerblad, grönkål, syrad silverlök och dill",
-          "Veckans gröda: Polenta med peccorino, rostad vitlökscreme, smörkokt ärta och confiterad tomat"
+          "Fiskgryta med handskalade räkor, fänkål, saffran, pakchoi och brödkrisp",
+          "Veckans gröda: Variation på jordärtskocka med dragon, svampskum, linser och shiitake"
         ],
         [
-          "Pankopanerad lårfilé av kyckling med ”risotto” på korn & lagrad prästost samt citron och grönkålspesto",
-          "Veckans gröda: Polenta med peccorino, rostad vitlökscreme, smörkokt ärta och confiterad tomat"
+          "Lammfärsbiffar med chevre, honungsrostad gulbeta, syrad rödkål och brysselkål",
+          "Veckans gröda: Variation på jordärtskocka med dragon, svampskum, linser och shiitake"
         ],
         [
-          "Rimmad oxbringa med sötsyrlig dillsky, morot, syltade senapsfrön och potatispuré",
-          "Veckans gröda: Polenta med peccorino, rostad vitlökscreme, smörkokt ärta och confiterad tomat"
+          "Knäreds kyckling med parmesanbakad spetskål, timjansky, parmesan & vitlökscremé och rostad potatis",
+          "Veckans gröda: Variation på jordärtskocka med dragon, svampskum, linser och shiitake"
         ],
         [
-          "Fänkålsrubbad pluma med cidersky, honungsrostade rotfrukter, emulsion på rostade fänkålsfrö och bakad lök",
-          "Veckans gröda: Polenta med peccorino, rostad vitlökscreme, smörkokt ärta och confiterad tomat"
+          "Klassiska wallenbergare med potatispuré, rårörda lingon, gröna ärtor och brynt smör",
+          "Veckans gröda: Variation på jordärtskocka med dragon, svampskum, linser och shiitake"
         ]
       ],
-      "week": 49,
+      "week": 50,
       "year": null,
       "date_label": null,
       "permanent": false,
@@ -559,10 +559,10 @@
       "coffeeIncluded": true,
       "price": "149kr",
       "source": "Restaurant website",
-      "status": "cached",
-      "error": "fetch failed",
-      "fetched": "2026-11-30T09:09:44.499Z",
-      "fetchMs": 8253
+      "status": "live",
+      "error": null,
+      "fetched": "2026-12-07T08:37:03.637Z",
+      "fetchMs": 1242
     },
     {
       "name": "Troppo",
@@ -606,14 +606,9 @@
       "status": "live",
       "error": null,
       "fetched": "2026-12-07T08:00:39.956Z",
-      "fetchMs": 811
+      "fetchMs": 0
     }
   ],
-  "errors": [
-    {
-      "name": "Matstudio Kungsmarken",
-      "detail": "fetch failed"
-    }
-  ],
-  "updated": "2026-12-07T08:00:47.397Z"
+  "errors": [],
+  "updated": "2026-12-07T08:37:03.637Z"
 }
