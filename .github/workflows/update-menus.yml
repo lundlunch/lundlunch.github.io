@@ -29,13 +29,9 @@ jobs:
       scraped: ${{ steps.window.outputs.run }}
     runs-on: ubuntu-latest
     steps:
-      - name: Read Monday trigger
+      - name: Check out full repository for Monday trigger
         if: github.event_name == 'push'
         uses: actions/checkout@v4
-        with:
-          persist-credentials: false
-          sparse-checkout: .automation/monday-menu-trigger.txt
-          sparse-checkout-cone-mode: false
       - name: Check Swedish-time refresh window
         id: window
         env:
@@ -69,11 +65,9 @@ jobs:
           fi
           echo "Decision: $(cat "$GITHUB_OUTPUT" | tr '\n' ' ')"
       - uses: actions/checkout@v4
-        if: steps.window.outputs.run == 'true'
+        if: steps.window.outputs.run == 'true' && github.event_name != 'push'
         with:
           ref: main
-          clean: true
-          sparse-checkout: ''
       - if: steps.window.outputs.run == 'true'
         uses: actions/setup-node@v4
         with:
