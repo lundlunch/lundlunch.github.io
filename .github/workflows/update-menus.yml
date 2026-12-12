@@ -46,7 +46,7 @@ jobs:
             today=$(TZ=Europe/Stockholm date +%F)
             requested=$(cat .automation/monday-menu-trigger.txt 2>/dev/null || true)
             friday_requested=$(cat .automation/friday-troppo-trigger.txt 2>/dev/null || true)
-            if [ "$HEAD_MESSAGE" = 'Trigger Friday Troppo menu refresh' ] && [ "$day" = '5' ] && [ "$hour" -ge 19 ] && [ "$friday_requested" = "$today" ]; then
+            if [ "$friday_requested" = "$today" ] && { [ "$HEAD_MESSAGE" = 'Test Friday Troppo menu refresh' ] || { [ "$HEAD_MESSAGE" = 'Trigger Friday Troppo menu refresh' ] && [ "$day" = '5' ] && [ "$hour" -ge 19 ]; }; }; then
               echo 'run=true' >> "$GITHUB_OUTPUT"
               echo 'troppo_only=true' >> "$GITHUB_OUTPUT"
             elif [ "$day" = "1" ] && [ "$hour" -ge 6 ] && [ "$hour" -lt 12 ] && [ "$requested" = "$today" ]; then
