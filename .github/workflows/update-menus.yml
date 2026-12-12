@@ -2,7 +2,7 @@ name: Update menus
 on:
   push:
     branches: [main]
-    paths: ['.automation/monday-menu-trigger.txt']
+    paths: ['.automation/monday-menu-trigger.txt', '.automation/friday-troppo-trigger.txt']
   workflow_dispatch:
     inputs:
       external_schedule:
@@ -29,7 +29,7 @@ jobs:
       scraped: ${{ steps.window.outputs.run }}
     runs-on: ubuntu-latest
     steps:
-      - name: Check out full repository for Monday trigger
+      - name: Check out full repository for push triggers
         if: github.event_name == 'push'
         uses: actions/checkout@v4
       - name: Check Swedish-time refresh window
@@ -37,6 +37,7 @@ jobs:
         env:
           EVENT_NAME: ${{ github.event_name }}
           EXTERNAL_SCHEDULE: ${{ inputs.external_schedule }}
+          HEAD_MESSAGE: ${{ github.event.head_commit.message }}
         run: |
           day=$(TZ=Europe/Stockholm date +%u)
           hour=$(TZ=Europe/Stockholm date +%H)
@@ -44,12 +45,16 @@ jobs:
           if [ "$EVENT_NAME" = "push" ]; then
             today=$(TZ=Europe/Stockholm date +%F)
             requested=$(cat .automation/monday-menu-trigger.txt 2>/dev/null || true)
-            if [ "$day" = "1" ] && [ "$hour" -ge 6 ] && [ "$hour" -lt 12 ] && [ "$requested" = "$today" ]; then
+            friday_requested=$(cat .automation/friday-troppo-trigger.txt 2>/dev/null || true)
+            if [ "$HEAD_MESSAGE" = 'Trigger Friday Troppo menu refresh' ] && [ "$day" = '5' ] && [ "$hour" -ge 19 ] && [ "$friday_requested" = "$today" ]; then
+              echo 'run=true' >> "$GITHUB_OUTPUT"
+              echo 'troppo_only=true' >> "$GITHUB_OUTPUT"
+            elif [ "$day" = "1" ] && [ "$hour" -ge 6 ] && [ "$hour" -lt 12 ] && [ "$requested" = "$today" ]; then
               echo 'run=true' >> "$GITHUB_OUTPUT"
               echo 'troppo_only=false' >> "$GITHUB_OUTPUT"
             else
               echo 'run=false' >> "$GITHUB_OUTPUT"
-              echo 'Monday trigger skipped: not a dated request for this morning.' >> "$GITHUB_STEP_SUMMARY"
+              echo 'Dated trigger skipped: no matching refresh window.' >> "$GITHUB_STEP_SUMMARY"
             fi
           elif [ "$EVENT_NAME" = "workflow_dispatch" ] && [ "$EXTERNAL_SCHEDULE" != "true" ]; then
             echo 'run=true' >> "$GITHUB_OUTPUT"
