@@ -605,10 +605,10 @@
       "source": "Restaurant website",
       "status": "live",
       "error": null,
-      "fetched": "2026-12-07T08:00:39.956Z",
-      "fetchMs": 0
+      "fetched": "2026-12-12T12:01:09.572Z",
+      "fetchMs": 260
     }
   ],
   "errors": [],
-  "updated": "2026-12-07T08:37:03.637Z"
+  "updated": "2026-12-12T12:01:09.572Z"
 }
