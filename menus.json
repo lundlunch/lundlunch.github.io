@@ -7,34 +7,26 @@
       "menu_url": "https://brickseatery.se/lunch",
       "days": [
         [
-          "Green: Ramen med bakat ägg, tofu, svamp, salladslök, äggnudlar, noori, chili och koriander",
-          "Local: Färsbiffar med rostad potatis, whiskeysås, rostad zucchinin, champinjoner, rödlök och kruspersilja",
-          "World wide: Grön thaicurry med kyckling, kokosmjölk, grönsaker, ris, koriander och lime"
+          "Green: Pasta med svampsås, lagrad ost, gröna bönor och purjolök",
+          "Local: Kålpudding med gräddsås, potatis, spetskål, kruspersilja och rädisa",
+          "World wide: Kyckling med jordnötssås, ris, rostade grönsaker, böngroddar, vårlök och chili"
         ],
         [
-          "Green: Pasta med rostad tomatsås, burrata, basilika, citron och ruccola",
-          "Local: Schnitzel med rostad potatis, skysås, sardell/citron kryddsmör, ärtor, kål och persilja",
-          "Pizza: Mozzarella, tomatsås, flankstek, bearnaisesås och purjolök"
+          "Green: Indisk curry med linser, paprika, lök och blomkål, kokosmjölk ris, papadums och yoghurt",
+          "Local: Pepparstekt “Black Angus Flap Steak” med klyftpotatis, bearnaisesås, bakad tomat och persilja"
         ],
         [
-          "Green: Krispig getost med bulgursallad, valnötter, örtmarinerad gurka, soltorkad tomat och picklad lök",
-          "Local: Helstekt fläskytterfilé med dragonsås, potatisstomp, gröna bönor och morot",
-          "World wide: Asiatiska fiskfärsbiffar med stekt ris, broccoli, gurka, wakame, chili och jordnötter",
-          "Pizza: Mozzarella, tomatsås, flankstek, bearnaisesås och purjolök"
+          "Jul stängt"
         ],
         [
-          "Green: Indisk \"palak paneer\" med ris, krämig ost, tomat, lök, koriander och naanbröd",
-          "Local: BBQ- kycklingklubbfile med coleslaw, timjanrostad potatis, majs, vårlök, tomat och chili",
-          "Pizza: Mozzarella, tomatsås, flankstek, bearnaisesås och purjolök",
-          "Äppelpaj: Vi bjuder våra lunchgäster på äppelpaj med vaniljgrädde"
+          "Jul stängt"
         ],
         [
-          "Green: Tacolasagne med keso, vegofärs, lök, ost, nachos, tomat och avokadokräm",
-          "Local: Pulled pork burgare med jalapenomajonnäs, bönor, krossade nachos, picklad lök och sallad",
-          "World wide: Spicy beef med ostronsås, nudelsallad, böngroddar, morot, stekt ägg och sesam"
+          "Jul stängt",
+          "Åter på plats igen torsdagen 7:e Jan"
         ]
       ],
-      "week": 51,
+      "week": 52,
       "year": null,
       "date_label": null,
       "permanent": false,
@@ -44,8 +36,8 @@
       "source": "Restaurant website",
       "status": "live",
       "error": null,
-      "fetched": "2026-12-14T09:00:44.032Z",
-      "fetchMs": 670
+      "fetched": "2026-12-21T09:03:31.910Z",
+      "fetchMs": 694
     },
     {
       "name": "Cafe Bryggan",
@@ -85,82 +77,46 @@
       "source": "Restaurant website",
       "status": "live",
       "error": null,
-      "fetched": "2026-12-14T09:00:46.123Z",
-      "fetchMs": 2724
+      "fetched": "2026-12-21T09:03:33.619Z",
+      "fetchMs": 2360
     },
     {
       "name": "Eatery Lund",
       "url": "https://eatery.se/anlaggningar/lund",
       "menu_url": "https://menu.pej.io/ea/menus/lund",
       "days": [
+        [],
         [
-          "Friterad kyckling — gochujangglaze, kålsallad, kimchimajonnäs, jasminris med sesam och lökkrisp",
-          "Bakad sej — rostade betor, gräslökshollandaise, dillpotatis och rostade pumpakärnor",
-          "Vegetarisk kung pao — blomkål, paprika, tofu, jordnötter och ris"
-        ],
-        [
-          "Mustig stifado på högrev — kanel och rödvin, bakad lök, klyftpotatis och vitlöksyoghurt",
-          "Saffransbakad kummel — gurka, räkor, dill, krämig skaldjurssås och potatismos",
-          "Vegobolognese — sallad på bönor, tomat och linser",
           "Sweet Tuesday — – vi bjuder på något sött till kaffet! 🍬"
         ],
+        [],
         [
-          "Nattbakad fläskkarré — salsa verde, parmesanrostad klyftpotatis, bakad palsternacka och skysås",
-          "Bakad kungsfisk — gubbröra, hyvlad morotssallad, dill- och citronpotatis samt krassekräm",
-          "Pankopanerade potatis- och kikärtsbiffar — rostad kål, currykräm och örtbulgur"
-        ],
-        [
-          "Köttfärslimpa — svampsås, dragonrostad potatis, pressgurka och rårörda lingon",
-          "Goansk fiskgryta — raita, picklad lök, kokos, naanbröd och basmatiris",
-          "Potatis- och purjolökssoppa — blomkålscouscous",
           "Pancake Thursday — – vi bjuder på pannkakor, lättvispad grädde och hemmagjord sylt! 🥞"
         ],
-        [
-          "Mozzarella- och tomatgratinerad kyckling — gremolata, klyftpotatis, ruccolasallad och vitlökskräm",
-          "Sesamstekt sej — soja- och ingefärsbakad pak choi, chiliolja, gochujangmajonnäs och ris",
-          "Palak paneer — spenat, tomat, kokos, rostad paprika, kikärtssallad och basmatiris"
-        ]
+        []
       ],
       "days_en": [
+        [],
         [
-          "Fried chicken — gochujang glaze, cabbage salad, kimchi mayonnaise, sesame jasmine rice and crispy onions",
-          "Baked saithe — roasted beetroot, chive hollandaise, dill potatoes and roasted pumpkin seeds",
-          "Vegetarian kung pao — cauliflower, peppers, tofu, peanuts and rice"
-        ],
-        [
-          "Rich beef chuck stifado — cinnamon and red wine, baked onion, potato wedges and garlic yoghurt",
-          "Saffron-baked hake — cucumber, prawns, dill, creamy shellfish sauce and mashed potatoes",
-          "Vegetarian bolognese — bean, tomato and lentil salad",
           "Sweet Tuesday — – we're treating you to something sweet with your coffee! 🍬"
         ],
+        [],
         [
-          "Slow-baked pork loin — salsa verde, parmesan-roasted potato wedges, baked parsnip and gravy",
-          "Baked redfish — Swedish egg and anchovy salad, shaved carrot salad, dill and lemon potatoes, and cress cream",
-          "Panko-breaded potato and chickpea patties — roasted cabbage, curry cream and herb bulgur"
-        ],
-        [
-          "Swedish meatloaf — mushroom sauce, tarragon-roasted potatoes, pickled cucumber and lingonberries",
-          "Goan fish curry — raita, pickled onion, coconut, naan and basmati rice",
-          "Potato and leek soup — cauliflower couscous",
           "Pancake Thursday — – we're treating you to pancakes, lightly whipped cream and homemade jam! 🥞"
         ],
-        [
-          "Mozzarella and tomato gratinated chicken — gremolata, potato wedges, rocket salad and garlic cream",
-          "Sesame-fried saithe — soy and ginger baked pak choi, chilli oil, gochujang mayonnaise and rice",
-          "Palak paneer — Indian spinach curry with paneer, tomato and coconut, roasted peppers, chickpea salad and basmati rice"
-        ]
+        []
       ],
       "originalLanguage": "sv",
       "year": 2026,
-      "week": 51,
+      "week": 52,
       "price": "139 kr · Early bird 132 kr (11:00–11:30) · Eatery card: 10% off",
       "coffeeIncluded": true,
       "permanent": false,
       "source": "Official Pej menu",
       "status": "live",
       "error": null,
-      "fetched": "2026-12-14T09:00:45.864Z",
-      "fetchMs": 2464
+      "fetched": "2026-12-21T09:03:33.386Z",
+      "fetchMs": 2127
     },
     {
       "name": "Höjdpunkten / Smaka på Kina",
@@ -202,10 +158,10 @@
       "coffeeIncluded": false,
       "price": "110 kr",
       "source": "Restaurant website",
-      "status": "live",
-      "error": null,
+      "status": "cached",
+      "error": "fetch failed",
       "fetched": "2026-12-14T09:00:44.018Z",
-      "fetchMs": 615
+      "fetchMs": 948
     },
     {
       "name": "Ideon Edison",
@@ -213,32 +169,25 @@
       "menu_url": "https://restaurangedison.se/lunch/",
       "days": [
         [
-          "Green: Gnocci/ostsås/bakad zucchini/fröer",
-          "Local: Isterband/dillstuvad potatis/rödbetor/senap",
-          "World Wide: Indisk biffgryta/linser/lökchutney/ris"
+          "Green: Linsgryta/ris/pumpa/halloumi/koriander",
+          "Local: Kroppkakor/lingon/brynt smör/rostad kål/äpple",
+          "World Wide: Kyckling Rödcurry/ris/böngrodd/koriander/blomkål"
         ],
         [
-          "Green: Grekisk potatisgryta/olivsallad/vitlöksrostade rotfrukter",
-          "Local: Köttfärslimpa/bacon/svampsås/potatis/palsternacka",
-          "World Wide: Fiskgryta/saffran/krutonger/dill/potatis"
+          "Green: Vegbiff/rostad potatis/paprikacreme/ruccola",
+          "Local: Oxfärslimpa/grönpepparsås/stekt potatis",
+          "World Wide: PulledPork/brioche/rödkål/senapscreme"
         ],
         [
-          "Green: Panerad fetaost/ratatouille/potatisstomp",
-          "Local: Glacerade revben/rödkål/rostad potatis/sky",
-          "World Wide: Panerad kyckling/ceasarcreme/brioche/picklad lök"
+          "Green: Dillgryta/ostronskivling/kokt potatis/morot",
+          "Local: Kålpudding/kokt potatis/gräddsås/lingon"
         ],
         [
-          "Green: Veg chili/ris/jalapeno/picklad lök",
-          "Local: OxLasagne/kryddig tomatsås/ruccola/lagrad ost",
-          "World Wide: Sojaglacerad fläsksida/gurksallad/böngroddar/ris"
+          "Green: GOD JUL!"
         ],
-        [
-          "Green: Kikärtsbiff/tabbolueh/aioli/persilja",
-          "Local: Fiskbiff/äggsås/gräslök/rostad blomkål",
-          "World Wide: PulledPork/rostad vitlökscreme/sojapicklad svamp/ris"
-        ]
+        []
       ],
-      "week": 50,
+      "week": 52,
       "year": null,
       "date_label": null,
       "permanent": false,
@@ -248,8 +197,8 @@
       "source": "Restaurant website",
       "status": "live",
       "error": null,
-      "fetched": "2026-12-14T09:00:44.362Z",
-      "fetchMs": 958
+      "fetched": "2026-12-21T09:03:32.155Z",
+      "fetchMs": 892
     },
     {
       "name": "Kantin",
@@ -257,42 +206,42 @@
       "menu_url": "https://www.kantinlund.se/",
       "days": [
         [
-          "Kamben – julmust & ingefäraglaze – rostad potatis – aioli – picklad kål – grönkål",
+          "Brässerat Högrev – gul chilimajo – rostad lök – pickles – rostad palsternacka – sky – kokt potatis",
           "Veckans vegetariska: Friterad polenta – äpple & misokräm – svamp – lingon – ruccola – grana padano",
           "Månadens alternativ: Pannbiff – kokt potatis – gräddsås – rårörda lingon – saltgurka – persilja"
         ],
         [
-          "Kalvgryta i dill – kokt potatis – rostad morot – pickles – rostad lök – dill",
+          "Råbiff – Oxtartar – dijonaise – krispig lök – rostad gulbeta – cornichons – örter",
           "Veckans vegetariska: Friterad polenta – äpple & misokräm – svamp – lingon – ruccola – grana padano",
           "Månadens alternativ: Pannbiff – kokt potatis – gräddsås – rårörda lingon – saltgurka – persilja"
         ],
         [
-          "Nattbakat högrev – bearnaisemajonnäs – rostad blomkål – potatis – skysås – pickles – dill",
+          "Julstängt till den 6/1",
           "Veckans vegetariska: Friterad polenta – äpple & misokräm – svamp – lingon – ruccola – grana padano",
           "Månadens alternativ: Pannbiff – kokt potatis – gräddsås – rårörda lingon – saltgurka – persilja"
         ],
         [
-          "Oxtartar – citronaioli – dragonpicklad fänkål – rostad broccoli – rostade pumpakärnor – dill",
+          "Julstängt till den 6/1",
           "Veckans vegetariska: Friterad polenta – äpple & misokräm – svamp – lingon – ruccola – grana padano",
           "Månadens alternativ: Pannbiff – kokt potatis – gräddsås – rårörda lingon – saltgurka – persilja"
         ],
         [
-          "Ryggbiff – lök x3 – steksky – saltgurka – rostad potatis",
+          "Julstängt till den 6/1",
           "Veckans vegetariska: Friterad polenta – äpple & misokräm – svamp – lingon – ruccola – grana padano",
           "Månadens alternativ: Pannbiff – kokt potatis – gräddsås – rårörda lingon – saltgurka – persilja"
         ]
       ],
-      "week": 51,
+      "week": 52,
       "year": null,
-      "date_label": "Meny 14/12 – 18/12",
+      "date_label": "Meny 21/12 – 25/12",
       "permanent": false,
       "originalLanguage": "sv",
       "coffeeIncluded": true,
       "source": "Restaurant website",
       "status": "live",
       "error": null,
-      "fetched": "2026-12-14T09:00:44.412Z",
-      "fetchMs": 1007
+      "fetched": "2026-12-21T09:03:32.218Z",
+      "fetchMs": 954
     },
     {
       "name": "Medicon Village / Inspira",
@@ -300,37 +249,37 @@
       "menu_url": "https://restauranginspira.se/",
       "days": [
         [
-          "Green | Tortellini & citronsås bakad kål & rostade frö",
-          "Local | Kycklingbröst Linsragu med fläsk | potatispuré & blomkål",
-          "Asia | Dumplings & buljong sojamarinerat ägg | kinakål | morot & groddar",
-          "World | Italiensk kycklinggryta saffransris & pesto"
-        ],
-        [
-          "Green | Pineapple Thai tofu jasminris | groddar & koriander",
-          "Local | Dillbakad lax bakad morot | kokt potatis & hollandaise",
-          "Asia | Dumplings & buljong sojamarinerat ägg | kinakål | morot & groddar",
-          "World | Kalvfärsbiff ”tonnato” tonfisksås | rostad potatis | kapris | citron & ruccola"
-        ],
-        [
-          "Green | Ost- & grönkålspaj kornrissallad & apelsincrème",
-          "Local | Kålpudding gräddsås | lingon & spetskålsallad",
-          "Asia | Vindaloo på fläsk basmatiris | bakad morot & myntayoghurt",
-          "World | Kalvfärsbiff ”tonnato” tonfisksås | rostad potatis | kapris | citron & ruccola"
-        ],
-        [
-          "Green | Pannoumi stroganoff svamp | paprika | ris | saltgurka & gräddfil",
-          "Local | Apelsin- & stjärnanisbräserad högrev potatismos & krispig grönkål",
-          "Asia | Vindaloo på fläsk basmatiris | bakad morot & myntayoghurt",
-          "World | Egg fried rice chorizo | kyckling | räkchips & currymayo"
-        ],
-        [
-          "Green | Okonomiyaki misobakad blomkål | gari | sesam & koriander",
-          "Local | Senapsglaserad grissida rödkål | sky | stekt kulpotatis & äppelkompott",
+          "Green | bakad rotselleri & belugalinser potatis & selleripuré | picklad silverlök",
+          "Local | Inspiras Gulash potatispuré | saltgurka | gräddfil & persilja",
           "Asia | Massaman curry kyckling | potatis | jordnötter | jasminris & koriander",
-          "World | Egg fried rice chorizo | kyckling | räkchips & currymayo"
+          "World |"
+        ],
+        [
+          "Green | Shakshuka liba & hummus",
+          "Local | Vitlöksrostad Scampi & Tagliatelle skaldjurssås | tomat & Ruccola",
+          "Asia |",
+          "World | Birria taco ris | tortilla | pico de gallo & avokadocrème"
+        ],
+        [
+          "Green |",
+          "Local |",
+          "Asia |",
+          "World |"
+        ],
+        [
+          "Green |",
+          "Local |",
+          "Asia |",
+          "World |"
+        ],
+        [
+          "Green |",
+          "Local |",
+          "Asia |",
+          "World |"
         ]
       ],
-      "week": 51,
+      "week": 52,
       "year": null,
       "date_label": null,
       "permanent": false,
@@ -339,8 +288,8 @@
       "source": "Restaurant website",
       "status": "live",
       "error": null,
-      "fetched": "2026-12-14T09:00:44.600Z",
-      "fetchMs": 1195
+      "fetched": "2026-12-21T09:03:32.447Z",
+      "fetchMs": 1182
     },
     {
       "name": "Salads and Smoothies",
@@ -463,8 +412,8 @@
       "source": "Restaurant website",
       "status": "live",
       "error": null,
-      "fetched": "2026-12-14T09:00:45.600Z",
-      "fetchMs": 2194
+      "fetched": "2026-12-21T09:03:34.588Z",
+      "fetchMs": 3321
     },
     {
       "name": "Lokal 4",
@@ -514,7 +463,7 @@
           "Veg: Bell pepper – soy beans – cheese"
         ],
         [
-          "Small Christmas buffet"
+          "Small Christmas buffet Därefter julstängt till 11 januari. God jul! Then closed for Christmas until January 11. Merry Christmas!"
         ]
       ],
       "coffeeIncluded": true,
@@ -522,8 +471,8 @@
       "source": "Restaurant website",
       "status": "live",
       "error": null,
-      "fetched": "2026-12-14T09:00:44.879Z",
-      "fetchMs": 1472
+      "fetched": "2026-12-21T09:03:32.781Z",
+      "fetchMs": 1513
     },
     {
       "name": "Matstudio Kungsmarken",
@@ -531,27 +480,16 @@
       "menu_url": "https://www.matstudiokungsmarken.se/lunch/",
       "days": [
         [
-          "Stekt rimmat sidfläsk med löksås, rårörda lingon och persilja",
-          "Veckans gröda: Senapsgriljerad kålrot med rödkål, rostad potatis och äpple samt skånsk senapssås"
+          "Sista lunchen för i år serverar vi en jul inspirerad buffé Observera att vi inte serverar a la carte denna dag"
         ],
         [
-          "Halstrad regnbåge med sandefjordsås, smörbakad blomkål och picklade senapsfrö",
-          "Veckans gröda: Senapsgriljerad kålrot med rödkål, rostad potatis och äpple samt skånsk senapssås"
+          "Endast avhämtning för julmat Onsdag-Söndag Stängt Kontakt och Öppetider Måndag till Fredag: Café 09:00-16:00 Dagens Lunch 11:30-14:00"
         ],
-        [
-          "Kycklingbröst från Knäred med dijon, dragonoch krispig bacon samt rostad broccoli",
-          "Veckans gröda: Senapsgriljerad kålrot med rödkål, rostad potatis och äpple samt skånsk senapssås"
-        ],
-        [
-          "Viltfärsbiff med enbärsrostade rotfrukter, gräddsås och krispig lök",
-          "Veckans gröda: Senapsgriljerad kålrot med rödkål, rostad potatis och äpple samt skånsk senapssås"
-        ],
-        [
-          "Nattbakad och ingefärsglacerad fläsksida med rödkål, rostad potatis, äpple och grönkål",
-          "Veckans gröda: Senapsgriljerad kålrot med rödkål, rostad potatis och äpple samt skånsk senapssås"
-        ]
+        [],
+        [],
+        []
       ],
-      "week": 51,
+      "week": 52,
       "year": null,
       "date_label": null,
       "permanent": false,
@@ -561,8 +499,8 @@
       "source": "Restaurant website",
       "status": "live",
       "error": null,
-      "fetched": "2026-12-14T09:00:45.094Z",
-      "fetchMs": 1686
+      "fetched": "2026-12-21T09:03:33.128Z",
+      "fetchMs": 1859
     },
     {
       "name": "Troppo",
@@ -570,27 +508,27 @@
       "menu_url": "https://www.troppo.se/lunch",
       "days": [
         [
-          "Giew Gai Nan - Chicken Dumpling Soup Chicken dumplings in daikon broth, pak choi, bean sprouts, cilantro, sesame, garlic. Complimentary jasmine rice. (Chinese - S-E Asian)",
-          "Giew Hed Nan - Mushroom Dumpling Soup King oyster & shiitake mushrooms in daikon broth, pak choi, bean sprouts, cilantro, sesame, garlic. Complimentary jasmine rice. (Chinese - S-E Asian)"
+          "Paneang - Rooster Patties (curry paste made from scratch, rooster patties, orange, lemon, lime, pak choi, kaffir lime, peanuts). Contains peanuts in curry paste! Complimentary jasmine rice. (Troppo/Thai)",
+          "Paneang Citrus Grilled Celeriac (V) (curry paste made from scratch, celeriac, soy protein, orange, lemon, lime, pak choi, kaffir lime, peanuts). Contains peanuts in curry paste! Complimentary jasmine rice. (Troppo/Thai)"
         ],
         [
-          "Giew Gai Nan - Chicken Dumpling Soup Chicken dumplings in daikon broth, pak choi, bean sprouts, cilantro, sesame, garlic. Complimentary jasmine rice. (Chinese - S-E Asian)",
-          "Giew Hed Nan - Mushroom Dumpling Soup King oyster & shiitake mushrooms in daikon broth, pak choi, bean sprouts, cilantro, sesame, garlic. Complimentary jasmine rice. (Chinese - S-E Asian)"
+          "Paneang - Rooster Patties (curry paste made from scratch, rooster patties, orange, lemon, lime, pak choi, kaffir lime, peanuts). Contains peanuts in curry paste! Complimentary jasmine rice. (Troppo/Thai)",
+          "Paneang Citrus Grilled Celeriac (V) (curry paste made from scratch, celeriac, soy protein, orange, lemon, lime, pak choi, kaffir lime, peanuts). Contains peanuts in curry paste! Complimentary jasmine rice. (Troppo/Thai)"
         ],
         [
-          "Giew Gai Nan - Chicken Dumpling Soup Chicken dumplings in daikon broth, pak choi, bean sprouts, cilantro, sesame, garlic. Complimentary jasmine rice. (Chinese - S-E Asian)",
-          "Giew Hed Nan - Mushroom Dumpling Soup King oyster & shiitake mushrooms in daikon broth, pak choi, bean sprouts, cilantro, sesame, garlic. Complimentary jasmine rice. (Chinese - S-E Asian)"
+          "Paneang - Rooster Patties (curry paste made from scratch, rooster patties, orange, lemon, lime, pak choi, kaffir lime, peanuts). Contains peanuts in curry paste! Complimentary jasmine rice. (Troppo/Thai)",
+          "Paneang Citrus Grilled Celeriac (V) (curry paste made from scratch, celeriac, soy protein, orange, lemon, lime, pak choi, kaffir lime, peanuts). Contains peanuts in curry paste! Complimentary jasmine rice. (Troppo/Thai)"
         ],
         [
-          "Giew Gai Nan - Chicken Dumpling Soup Chicken dumplings in daikon broth, pak choi, bean sprouts, cilantro, sesame, garlic. Complimentary jasmine rice. (Chinese - S-E Asian)",
-          "Giew Hed Nan - Mushroom Dumpling Soup King oyster & shiitake mushrooms in daikon broth, pak choi, bean sprouts, cilantro, sesame, garlic. Complimentary jasmine rice. (Chinese - S-E Asian)"
+          "Paneang - Rooster Patties (curry paste made from scratch, rooster patties, orange, lemon, lime, pak choi, kaffir lime, peanuts). Contains peanuts in curry paste! Complimentary jasmine rice. (Troppo/Thai)",
+          "Paneang Citrus Grilled Celeriac (V) (curry paste made from scratch, celeriac, soy protein, orange, lemon, lime, pak choi, kaffir lime, peanuts). Contains peanuts in curry paste! Complimentary jasmine rice. (Troppo/Thai)"
         ],
         [
-          "Giew Gai Nan - Chicken Dumpling Soup Chicken dumplings in daikon broth, pak choi, bean sprouts, cilantro, sesame, garlic. Complimentary jasmine rice. (Chinese - S-E Asian)",
-          "Giew Hed Nan - Mushroom Dumpling Soup King oyster & shiitake mushrooms in daikon broth, pak choi, bean sprouts, cilantro, sesame, garlic. Complimentary jasmine rice. (Chinese - S-E Asian)"
+          "Paneang - Rooster Patties (curry paste made from scratch, rooster patties, orange, lemon, lime, pak choi, kaffir lime, peanuts). Contains peanuts in curry paste! Complimentary jasmine rice. (Troppo/Thai)",
+          "Paneang Citrus Grilled Celeriac (V) (curry paste made from scratch, celeriac, soy protein, orange, lemon, lime, pak choi, kaffir lime, peanuts). Contains peanuts in curry paste! Complimentary jasmine rice. (Troppo/Thai)"
         ]
       ],
-      "week": 51,
+      "week": 52,
       "year": 2026,
       "date_label": null,
       "permanent": false,
@@ -600,10 +538,15 @@
       "source": "Restaurant website",
       "status": "live",
       "error": null,
-      "fetched": "2026-12-18T20:06:58.259Z",
-      "fetchMs": 443
+      "fetched": "2026-12-21T09:03:32.502Z",
+      "fetchMs": 1232
     }
   ],
-  "errors": [],
-  "updated": "2026-12-18T20:06:58.259Z"
+  "errors": [
+    {
+      "name": "Höjdpunkten / Smaka på Kina",
+      "detail": "fetch failed"
+    }
+  ],
+  "updated": "2026-12-21T09:03:34.588Z"
 }
